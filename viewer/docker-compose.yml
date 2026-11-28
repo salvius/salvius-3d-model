@@ -6,4 +6,5 @@ services:
     volumes:
       - ../salvius.urdf:/app/model/robot.urdf:ro
       - ../meshes:/app/model/meshes:ro
+      - ./public/animations:/app/dist/animations:ro
     restart: unless-stopped

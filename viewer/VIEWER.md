@@ -10,7 +10,7 @@ From the repository root, build and start the viewer:
 docker compose -f viewer/docker-compose.yml up --build
 ```
 
-Open [http://localhost:8080](http://localhost:8080). The compose file mounts `salvius.urdf` and `meshes/` read-only, so model changes do not require rebuilding the image. For another robot, update those mounts to its URDF and mesh directory; mesh paths in the URDF should be relative to the URDF file.
+Open [http://localhost:8080](http://localhost:8080). The compose file mounts `salvius.urdf`, `meshes/`, and the animation directory read-only, so model and animation edits do not require rebuilding the image. Reload the page or reselect an animation after editing its JSON so the viewer fetches the updated file. For another robot, update the model and mesh mounts; mesh paths in the URDF should be relative to the URDF file.
 
 ## Local development
 
